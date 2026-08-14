@@ -1,0 +1,26 @@
+[
+    {
+        "id": 14,
+        "nombre": "Queso",
+        "categoria": "Quesadillas",
+        "precio": 25
+    },
+    {
+        "id": 15,
+        "nombre": "Chicahrron",
+        "categoria": "Quesadillas",
+        "precio": 25
+    },
+    {
+        "id": 16,
+        "nombre": "Flor de calabaza",
+        "categoria": "Quesadillas",
+        "precio": 25
+    },
+    {
+        "id": 26,
+        "nombre": "Salchicha",
+        "categoria": "Guajolotes",
+        "precio": 45
+    }
+]
